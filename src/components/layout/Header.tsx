@@ -32,7 +32,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="flex h-14 items-center px-4">
+      <div className="flex h-14 items-center w-full max-w-6xl mx-auto px-4">
         <Link to="/" className="flex items-center gap-2 font-semibold">
           <Eye className="h-6 w-6 text-primary" />
           <span className="hidden sm:inline">Ophthalmic Path Master</span>
@@ -87,8 +87,8 @@ export function Header() {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <nav className="lg:hidden border-t border-border bg-background p-4">
-          <div className="grid grid-cols-2 gap-2">
+        <nav className="lg:hidden border-t border-border bg-background">
+          <div className="grid grid-cols-2 gap-2 w-full max-w-6xl mx-auto p-4">
             {navItems.map((item) => (
               <Link
                 key={item.path}
