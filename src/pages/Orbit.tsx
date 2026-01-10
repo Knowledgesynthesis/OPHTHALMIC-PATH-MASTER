@@ -44,7 +44,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Idiopathic Orbital Inflammation (IOI)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Previously "orbital pseudotumor"</li>
                   <li>Polymorphous infiltrate (lymphs, plasma cells)</li>
                   <li>Fibrosis in chronic cases</li>
@@ -54,7 +54,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Thyroid Eye Disease (TED)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Graves disease most common cause</li>
                   <li>Extraocular muscle enlargement</li>
                   <li>Muscle belly spared, tendon involved late</li>
@@ -66,7 +66,7 @@ export function Orbit() {
             </div>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="IgG4-Related Disease">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Bilateral lacrimal gland enlargement typical</li>
                   <li>Dense lymphoplasmacytic infiltrate</li>
                   <li>Storiform fibrosis</li>
@@ -76,7 +76,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Sarcoidosis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Non-caseating granulomas</li>
                   <li>Lacrimal gland common site</li>
                   <li>May cause optic neuropathy</li>
@@ -95,7 +95,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-3">
               <DiagramCard title="Reactive Hyperplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Polyclonal population</li>
                   <li>Mixed B and T cells</li>
                   <li>Germinal centers present</li>
@@ -103,14 +103,14 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Atypical Hyperplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Borderline features</li>
                   <li>May be clonal</li>
                   <li>Close follow-up needed</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="MALT Lymphoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common orbital lymphoma</li>
                   <li>Low-grade B-cell lymphoma</li>
                   <li>Monoclonal (light chain restriction)</li>
@@ -129,7 +129,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Infantile Hemangioma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common orbital tumor in children</li>
                   <li>Proliferating phase: GLUT1+</li>
                   <li>Involuting phase: fatty replacement</li>
@@ -137,7 +137,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Cavernous Hemangioma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common vascular tumor in adults</li>
                   <li>Well-encapsulated</li>
                   <li>Large blood-filled spaces</li>
@@ -146,7 +146,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Lymphangioma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Lymphatic malformation</li>
                   <li>Children and young adults</li>
                   <li>Ill-defined, infiltrative</li>
@@ -162,7 +162,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Pleomorphic Adenoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common epithelial tumor</li>
                   <li>Benign mixed tumor</li>
                   <li>Ductal and myoepithelial elements</li>
@@ -172,7 +172,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Adenoid Cystic Carcinoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common malignant lacrimal tumor</li>
                   <li>Cribriform "Swiss cheese" pattern</li>
                   <li>Perineural invasion characteristic</li>
@@ -192,7 +192,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Rhabdomyosarcoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common primary orbital malignancy in children</li>
                   <li>Embryonal type most common (orbit)</li>
                   <li>Small round blue cells</li>
@@ -202,7 +202,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Dermoid Cyst">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common congenital orbital tumor</li>
                   <li>Choristoma (normal tissue, wrong location)</li>
                   <li>Lined by keratinized epithelium</li>
@@ -218,7 +218,7 @@ export function Orbit() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Orbital Cellulitis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Usually from sinusitis</li>
                   <li>Post-septal infection</li>
                   <li>Proptosis, limited motility</li>
@@ -227,7 +227,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Mucormycosis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Immunocompromised, diabetic</li>
                   <li>Broad, non-septate hyphae</li>
                   <li>Angioinvasive</li>
@@ -236,7 +236,7 @@ export function Orbit() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Aspergillosis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Septate, acute angle branching</li>
                   <li>Allergic, invasive, or mycetoma forms</li>
                   <li>May extend from sinuses</li>

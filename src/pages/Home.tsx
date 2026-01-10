@@ -131,12 +131,12 @@ export function Home() {
     <div className="space-y-8 pb-20 lg:pb-8">
       <div className="text-center space-y-4">
         <div className="flex justify-center">
-          <div className="p-4 rounded-full bg-[var(--color-primary)]/10">
-            <Eye className="h-12 w-12 text-[var(--color-primary)]" />
+          <div className="p-4 rounded-full bg-primary/10">
+            <Eye className="h-12 w-12 text-primary" />
           </div>
         </div>
         <h1 className="text-3xl md:text-4xl font-bold">Ophthalmic Path Master</h1>
-        <p className="text-[var(--color-muted-foreground)] max-w-2xl mx-auto">
+        <p className="text-muted-foreground max-w-2xl mx-auto">
           A comprehensive pathology-resident-level educational platform covering ophthalmic pathology
           through synthetic diagrams and pattern-based learning.
         </p>
@@ -147,10 +147,10 @@ export function Home() {
           const Icon = module.icon
           return (
             <Link key={module.path} to={module.path}>
-              <Card className="h-full transition-all hover:border-[var(--color-primary)] hover:shadow-lg cursor-pointer">
+              <Card className="h-full transition-all hover:border-primary hover:shadow-lg cursor-pointer">
                 <CardHeader>
                   <div className="flex items-center gap-3">
-                    <div className={`p-2 rounded-lg bg-[var(--color-secondary)] ${module.color}`}>
+                    <div className={`p-2 rounded-lg bg-secondary ${module.color}`}>
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>
@@ -165,10 +165,10 @@ export function Home() {
         })}
       </div>
 
-      <Card className="border-[var(--color-primary)]/50 bg-[var(--color-primary)]/5">
+      <Card className="border-primary/50 bg-primary/5">
         <CardHeader>
-          <CardTitle className="text-[var(--color-primary)]">Educational Disclaimer</CardTitle>
-          <CardDescription className="text-[var(--color-foreground)]/80">
+          <CardTitle className="text-primary">Educational Disclaimer</CardTitle>
+          <CardDescription className="text-foreground/80">
             This application is for educational purposes only. All content is synthetic and
             diagrammatic. This tool should not be used for patient diagnosis or clinical
             decision-making. No real patient images or PHI are included.

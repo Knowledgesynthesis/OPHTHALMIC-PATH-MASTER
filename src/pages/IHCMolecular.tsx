@@ -66,7 +66,7 @@ export function IHCMolecular() {
             <PatternTable patterns={molecularMarkers} title="Key Molecular Markers" />
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Uveal Melanoma Molecular Profile">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>Class 1:</strong> Low metastatic risk, better prognosis</li>
                   <li><strong>Class 2:</strong> High metastatic risk, poor prognosis</li>
                   <li><strong>Monosomy 3:</strong> Loss of chromosome 3, metastatic risk</li>
@@ -75,7 +75,7 @@ export function IHCMolecular() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="GNAQ/GNA11 Mutations">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Found in 80-90% of uveal melanomas</li>
                   <li>Mutually exclusive</li>
                   <li>Early/initiating event</li>
@@ -90,7 +90,7 @@ export function IHCMolecular() {
         <Section title="Retinoblastoma">
           <div className="space-y-4">
             <DiagramCard title="RB1 Gene">
-              <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+              <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                 <li>Tumor suppressor gene at 13q14</li>
                 <li>Two-hit hypothesis (Knudson)</li>
                 <li>Hereditary: germline + somatic mutation</li>
@@ -109,7 +109,7 @@ export function IHCMolecular() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Conjunctival SCC Panel">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>CK (pan-cytokeratin):</strong> Confirms epithelial origin</li>
                   <li><strong>p63:</strong> Squamous differentiation marker</li>
                   <li><strong>p16:</strong> HPV surrogate marker (block positive)</li>
@@ -118,7 +118,7 @@ export function IHCMolecular() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="HPV in OSSN">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>HPV types 16, 18 most common</li>
                   <li>p16 overexpression suggests HPV</li>
                   <li>PCR or ISH can confirm</li>
@@ -133,7 +133,7 @@ export function IHCMolecular() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="B-Cell Markers">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>CD20:</strong> Pan-B cell marker</li>
                   <li><strong>CD79a:</strong> Pan-B cell marker</li>
                   <li><strong>PAX5:</strong> B-cell transcription factor</li>
@@ -142,7 +142,7 @@ export function IHCMolecular() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="T-Cell Markers">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>CD3:</strong> Pan-T cell marker</li>
                   <li><strong>CD4:</strong> Helper T cells</li>
                   <li><strong>CD8:</strong> Cytotoxic T cells</li>
@@ -160,7 +160,7 @@ export function IHCMolecular() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Congo Red">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Amyloid detection</li>
                   <li>Apple-green birefringence</li>
                   <li>Lattice corneal dystrophy</li>
@@ -168,35 +168,35 @@ export function IHCMolecular() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Masson Trichrome">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Hyaline deposits (red)</li>
                   <li>Granular corneal dystrophy</li>
                   <li>Collagen (blue)</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Alcian Blue">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Mucopolysaccharides</li>
                   <li>Macular corneal dystrophy</li>
                   <li>GAGs (blue staining)</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="GMS/PAS">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Fungal organisms</li>
                   <li>Basement membranes</li>
                   <li>Descemet membrane</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Iron Stains">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Perl's Prussian blue</li>
                   <li>Siderosis</li>
                   <li>Hemosiderin deposits</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Calcium Stains">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Von Kossa, Alizarin red</li>
                   <li>Band keratopathy</li>
                   <li>Calcification in tumors</li>
@@ -210,7 +210,7 @@ export function IHCMolecular() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="FISH">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Chromosome copy number</li>
                   <li>Monosomy 3 in uveal melanoma</li>
                   <li>8q gain</li>
@@ -218,7 +218,7 @@ export function IHCMolecular() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Gene Expression Profiling">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>DecisionDx-UM for uveal melanoma</li>
                   <li>Class 1 vs Class 2 classification</li>
                   <li>Prognostic stratification</li>

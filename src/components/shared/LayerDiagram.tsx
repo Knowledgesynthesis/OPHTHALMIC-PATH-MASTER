@@ -14,14 +14,14 @@ interface LayerDiagramProps {
 export function LayerDiagram({ layers, title }: LayerDiagramProps) {
   return (
     <div className="space-y-2">
-      {title && <p className="text-sm font-medium text-[var(--color-muted-foreground)] mb-3">{title}</p>}
+      {title && <p className="text-sm font-medium text-muted-foreground mb-3">{title}</p>}
       <div className="space-y-1">
         {layers.map((layer, index) => (
           <div
             key={index}
             className={cn(
-              'flex items-center gap-3 p-3 rounded-md border border-[var(--color-border)]',
-              'transition-colors hover:border-[var(--color-primary)]'
+              'flex items-center gap-3 p-3 rounded-md border border-border',
+              'transition-colors hover:border-primary'
             )}
           >
             <div
@@ -31,7 +31,7 @@ export function LayerDiagram({ layers, title }: LayerDiagramProps) {
             <div className="flex-1">
               <p className="font-medium text-sm">{layer.name}</p>
               {layer.description && (
-                <p className="text-xs text-[var(--color-muted-foreground)]">{layer.description}</p>
+                <p className="text-xs text-muted-foreground">{layer.description}</p>
               )}
             </div>
           </div>

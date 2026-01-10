@@ -31,10 +31,10 @@ export function Header() {
   const location = useLocation()
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-[var(--color-border)] bg-[var(--color-background)]/95 backdrop-blur supports-[backdrop-filter]:bg-[var(--color-background)]/60">
+    <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="flex h-14 items-center px-4">
         <Link to="/" className="flex items-center gap-2 font-semibold">
-          <Eye className="h-6 w-6 text-[var(--color-primary)]" />
+          <Eye className="h-6 w-6 text-primary" />
           <span className="hidden sm:inline">Ophthalmic Path Master</span>
           <span className="sm:hidden">OPM</span>
         </Link>
@@ -50,8 +50,8 @@ export function Header() {
               className={cn(
                 'text-sm px-2 py-1 rounded-md whitespace-nowrap transition-colors',
                 location.pathname === item.path
-                  ? 'bg-[var(--color-primary)] text-[var(--color-primary-foreground)]'
-                  : 'text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]'
+                  ? 'bg-primary text-primary-foreground'
+                  : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
               )}
             >
               {item.label}
@@ -87,7 +87,7 @@ export function Header() {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <nav className="lg:hidden border-t border-[var(--color-border)] bg-[var(--color-background)] p-4">
+        <nav className="lg:hidden border-t border-border bg-background p-4">
           <div className="grid grid-cols-2 gap-2">
             {navItems.map((item) => (
               <Link
@@ -97,8 +97,8 @@ export function Header() {
                 className={cn(
                   'text-sm px-3 py-2 rounded-md transition-colors',
                   location.pathname === item.path
-                    ? 'bg-[var(--color-primary)] text-[var(--color-primary-foreground)]'
-                    : 'text-[var(--color-muted-foreground)] hover:text-[var(--color-foreground)] hover:bg-[var(--color-secondary)]'
+                    ? 'bg-primary text-primary-foreground'
+                    : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                 )}
               >
                 {item.label}

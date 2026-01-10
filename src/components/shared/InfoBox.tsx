@@ -1,4 +1,4 @@
-import { ReactNode } from 'react'
+import { type ReactNode } from 'react'
 import { AlertTriangle, Info, Lightbulb } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
@@ -29,7 +29,7 @@ export function InfoBox({ type, title, children }: InfoBoxProps) {
         <Icon className="h-5 w-5 mt-0.5 flex-shrink-0" />
         <div>
           {title && <p className="font-semibold mb-1">{title}</p>}
-          <div className="text-sm text-[var(--color-foreground)]/90">{children}</div>
+          <div className="text-sm text-foreground/90">{children}</div>
         </div>
       </div>
     </div>

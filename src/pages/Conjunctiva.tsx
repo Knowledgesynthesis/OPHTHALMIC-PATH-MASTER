@@ -65,7 +65,7 @@ export function Conjunctiva() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Pinguecula">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Elastotic degeneration of subepithelial tissue</li>
                   <li>UV exposure related</li>
                   <li>Yellowish nodule on conjunctiva</li>
@@ -74,7 +74,7 @@ export function Conjunctiva() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Pterygium">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Wing-shaped growth onto cornea</li>
                   <li>Elastotic degeneration</li>
                   <li>Fibrovascular tissue</li>
@@ -91,7 +91,7 @@ export function Conjunctiva() {
             <PatternTable patterns={squamousLesions} title="Conjunctival Intraepithelial Neoplasia Spectrum" />
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Risk Factors">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>UV exposure</li>
                   <li>HPV infection (types 16, 18)</li>
                   <li>HIV/immunosuppression</li>
@@ -100,7 +100,7 @@ export function Conjunctiva() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="IHC Panel">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>p16: HPV-related cases positive</li>
                   <li>p53: Often mutant pattern</li>
                   <li>Ki-67: Increased in dysplasia</li>
@@ -118,7 +118,7 @@ export function Conjunctiva() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Racial Melanosis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Benign pigmentation</li>
                   <li>Increased melanin in basal epithelium</li>
                   <li>No melanocytic proliferation</li>
@@ -126,7 +126,7 @@ export function Conjunctiva() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Nevus">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common melanocytic lesion</li>
                   <li>Compound (most common)</li>
                   <li>Subepithelial (intradermal)</li>
@@ -135,7 +135,7 @@ export function Conjunctiva() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="PAM">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Primary Acquired Melanosis</li>
                   <li>PAM without atypia: benign</li>
                   <li>PAM with atypia: premalignant</li>
@@ -146,7 +146,7 @@ export function Conjunctiva() {
             <Section title="Conjunctival Melanoma">
               <div className="space-y-4">
                 <DiagramCard title="Key Features">
-                  <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                  <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                     <li>Arises from PAM (75%), nevus (20%), or de novo (5%)</li>
                     <li>Epithelioid, spindle, or mixed cells</li>
                     <li>Junctional activity with pagetoid spread</li>
@@ -167,7 +167,7 @@ export function Conjunctiva() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Reactive Lymphoid Hyperplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Polyclonal lymphoid population</li>
                   <li>Mixed B and T cells</li>
                   <li>Germinal centers present</li>
@@ -175,7 +175,7 @@ export function Conjunctiva() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="MALT Lymphoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Low-grade B-cell lymphoma</li>
                   <li>Monoclonal (light chain restriction)</li>
                   <li>Lymphoepithelial lesions</li>

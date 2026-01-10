@@ -12,12 +12,12 @@ export function SpecimenHandling() {
       <div className="grid gap-6">
         <Section title="Globe Orientation">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               Proper orientation of enucleated eyes is critical for accurate pathological assessment and correlation with clinical findings.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Key Landmarks">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Long posterior ciliary arteries (3 & 9 o'clock)</li>
                   <li>Short posterior ciliary arteries</li>
                   <li>Optic nerve position</li>
@@ -27,7 +27,7 @@ export function SpecimenHandling() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Orientation Steps">
-                <ol className="list-decimal list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ol className="list-decimal list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Identify optic nerve (posterior)</li>
                   <li>Locate long posterior ciliary arteries</li>
                   <li>Determine horizontal meridian</li>
@@ -43,7 +43,7 @@ export function SpecimenHandling() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-3">
               <DiagramCard title="Pupil-Optic Nerve (P-O)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Most common method</li>
                   <li>Horizontal section through pupil to ON</li>
                   <li>Shows macula and disc</li>
@@ -51,14 +51,14 @@ export function SpecimenHandling() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Vertical Section">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Superior to inferior</li>
                   <li>Good for superior/inferior lesions</li>
                   <li>May miss macula</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Calottes Method">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Transverse slices</li>
                   <li>Multiple sections possible</li>
                   <li>Good for diffuse lesions</li>
@@ -72,7 +72,7 @@ export function SpecimenHandling() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Standard Fixation">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>10% neutral buffered formalin</li>
                   <li>Minimum 24-48 hours for globes</li>
                   <li>Inject fixative through sclera if large</li>
@@ -80,7 +80,7 @@ export function SpecimenHandling() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Special Fixatives">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Glutaraldehyde (EM)</li>
                   <li>Bouin's (retina detail)</li>
                   <li>Zenker's (retinoblastoma)</li>
@@ -98,32 +98,32 @@ export function SpecimenHandling() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Retinal Detachment">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Artifactual separation during processing. Look for smooth edges and absence of subretinal material.
                 </p>
               </DiagramCard>
               <DiagramCard title="Corneal Folds">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Processing artifact in cornea. May mimic Descemet's membrane breaks.
                 </p>
               </DiagramCard>
               <DiagramCard title="Lens Changes">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Morgagnian globules and artifactual vacuoles from processing.
                 </p>
               </DiagramCard>
               <DiagramCard title="RPE Disruption">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Separation of RPE from Bruch's membrane - common artifact.
                 </p>
               </DiagramCard>
               <DiagramCard title="Vitreous Collapse">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Normal processing artifact. Vitreous rarely preserved intact.
                 </p>
               </DiagramCard>
               <DiagramCard title="Crush Artifact">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   From handling. May obscure cellular detail at margins.
                 </p>
               </DiagramCard>
@@ -134,7 +134,7 @@ export function SpecimenHandling() {
         <Section title="Gross Examination">
           <div className="space-y-4">
             <DiagramCard title="Systematic Approach">
-              <ol className="list-decimal list-inside space-y-2 text-sm text-[var(--color-muted-foreground)]">
+              <ol className="list-decimal list-inside space-y-2 text-sm text-muted-foreground">
                 <li><strong>External examination:</strong> Measure globe dimensions (normal ~24mm AP), note any external lesions</li>
                 <li><strong>Cornea:</strong> Assess clarity, note any opacities or vascularization</li>
                 <li><strong>Anterior segment:</strong> Examine through cornea if clear - iris, pupil, anterior chamber</li>
