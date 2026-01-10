@@ -4,9 +4,9 @@ import { BottomNav } from './BottomNav'
 
 export function Layout() {
   return (
-    <div className="min-h-screen flex flex-col bg-background">
+    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Header />
-      <main className="flex-1 w-full max-w-6xl mx-auto px-4 py-6">
+      <main style={{ flex: 1, width: '100%', maxWidth: '1152px', marginLeft: 'auto', marginRight: 'auto', paddingLeft: '1rem', paddingRight: '1rem', paddingTop: '1.5rem', paddingBottom: '1.5rem' }}>
         <Outlet />
       </main>
       <BottomNav />
