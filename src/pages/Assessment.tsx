@@ -168,10 +168,10 @@ export function Assessment() {
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="text-center py-8">
-                <p className="text-4xl font-bold text-[var(--color-primary)]">
+                <p className="text-4xl font-bold text-primary">
                   {correctCount} / {questions.length}
                 </p>
-                <p className="text-[var(--color-muted-foreground)] mt-2">
+                <p className="text-muted-foreground mt-2">
                   You answered {correctCount} out of {questions.length} questions correctly this session.
                 </p>
               </div>
@@ -197,7 +197,7 @@ export function Assessment() {
                       <div className="flex-1">
                         <p className="text-sm font-medium">{q.question}</p>
                         {!isCorrect && (
-                          <p className="text-xs text-[var(--color-muted-foreground)] mt-1">
+                          <p className="text-xs text-muted-foreground mt-1">
                             Correct answer: {q.options[q.correctAnswer]}
                           </p>
                         )}
@@ -230,17 +230,17 @@ export function Assessment() {
     >
       <div className="space-y-6 pb-20 lg:pb-8">
         <div className="flex items-center justify-between">
-          <span className="text-sm text-[var(--color-muted-foreground)]">
+          <span className="text-sm text-muted-foreground">
             Question {currentQuestion + 1} of {questions.length}
           </span>
-          <span className="text-xs px-2 py-1 rounded-full bg-[var(--color-secondary)] text-[var(--color-secondary-foreground)]">
+          <span className="text-xs px-2 py-1 rounded-full bg-secondary text-secondary-foreground">
             {question.category}
           </span>
         </div>
 
-        <div className="w-full bg-[var(--color-secondary)] rounded-full h-2">
+        <div className="w-full bg-secondary rounded-full h-2">
           <div
-            className="bg-[var(--color-primary)] h-2 rounded-full transition-all"
+            className="bg-primary h-2 rounded-full transition-all"
             style={{ width: `${((currentQuestion + 1) / questions.length) * 100}%` }}
           />
         </div>
@@ -251,7 +251,7 @@ export function Assessment() {
           </CardHeader>
           <CardContent className="space-y-3">
             {question.options.map((option, index) => {
-              let buttonClass = 'border-[var(--color-border)] hover:border-[var(--color-primary)]'
+              let buttonClass = 'border-border hover:border-primary'
 
               if (isAnswered) {
                 if (index === question.correctAnswer) {

@@ -52,14 +52,14 @@ export function Retina() {
             <PatternTable patterns={vascularPatterns} title="Vascular Patterns" />
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Diabetic Retinopathy Features">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>Non-proliferative:</strong> Microaneurysms, dot/blot hemorrhages, hard exudates, cotton wool spots</li>
                   <li><strong>Proliferative:</strong> Neovascularization at disc or elsewhere, vitreous hemorrhage, tractional detachment</li>
                   <li><strong>Histology:</strong> Pericyte ghost cells, BM thickening, endothelial proliferation</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Coats Disease">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Idiopathic retinal telangiectasia</li>
                   <li>Subretinal exudation (lipid-laden macrophages)</li>
                   <li>Abnormal vessels, aneurysms</li>
@@ -76,7 +76,7 @@ export function Retina() {
             <PatternTable patterns={degenerativeConditions} title="Degenerative Patterns" />
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="AMD - Dry Type">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Drusen: deposits between RPE and Bruch's</li>
                   <li>Hard drusen: small, discrete</li>
                   <li>Soft drusen: large, confluent</li>
@@ -84,7 +84,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="AMD - Wet Type">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Choroidal neovascularization (CNV)</li>
                   <li>Breaks through Bruch's membrane</li>
                   <li>Subretinal hemorrhage/fluid</li>
@@ -102,7 +102,7 @@ export function Retina() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="CMV Retinitis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Immunocompromised patients</li>
                   <li>Full thickness necrosis</li>
                   <li>Owl's eye inclusions (nuclear)</li>
@@ -110,7 +110,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Toxoplasmosis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Granulomatous inflammation</li>
                   <li>Encysted organisms in retina</li>
                   <li>Chorioretinal scar</li>
@@ -118,7 +118,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="HSV/VZV Retinitis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Acute retinal necrosis (ARN)</li>
                   <li>Peripheral necrotizing retinitis</li>
                   <li>Intranuclear inclusions</li>
@@ -126,7 +126,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Candida Endophthalmitis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>IV drug users, catheters</li>
                   <li>White fluffy chorioretinal lesions</li>
                   <li>Vitreous extension (string of pearls)</li>
@@ -134,7 +134,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Endogenous Bacterial">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Septicemia, endocarditis</li>
                   <li>Roth spots (hemorrhage + white center)</li>
                   <li>PMN infiltrate</li>
@@ -142,7 +142,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Syphilitic Retinitis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Secondary or tertiary syphilis</li>
                   <li>Placoid lesions</li>
                   <li>Vasculitis</li>
@@ -157,21 +157,21 @@ export function Retina() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-3">
               <DiagramCard title="Rhegmatogenous">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Break in retina allows fluid in</li>
                   <li>Myopia, lattice degeneration</li>
                   <li>Post-surgical, trauma</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Tractional">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Fibrovascular membranes pull retina</li>
                   <li>Proliferative diabetic retinopathy</li>
                   <li>Proliferative vitreoretinopathy (PVR)</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Exudative/Serous">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Fluid accumulation without break</li>
                   <li>Tumors, inflammation</li>
                   <li>VKH, posterior scleritis</li>
@@ -188,7 +188,7 @@ export function Retina() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Retinal Dysplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Disorganized retinal layers</li>
                   <li>Rosette formation</li>
                   <li>Associated with trisomies, PHPV</li>
@@ -196,7 +196,7 @@ export function Retina() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Retinopathy of Prematurity">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Premature infants, supplemental O2</li>
                   <li>Incomplete retinal vascularization</li>
                   <li>Fibrovascular proliferation at ridge</li>

@@ -66,7 +66,7 @@ export function Uvea() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Cell Types">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>Spindle A:</strong> Slender, low-grade nuclei, indistinct nucleoli</li>
                   <li><strong>Spindle B:</strong> Plumper cells, visible nucleoli</li>
                   <li><strong>Epithelioid:</strong> Large, pleomorphic, prominent nucleoli - worst prognosis</li>
@@ -74,7 +74,7 @@ export function Uvea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Prognostic Factors">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Tumor size (largest basal diameter, height)</li>
                   <li>Cell type (epithelioid worst)</li>
                   <li>Mitotic rate</li>
@@ -86,14 +86,14 @@ export function Uvea() {
             </div>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Locations">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li><strong>Choroid:</strong> Most common (~85%)</li>
                   <li><strong>Ciliary body:</strong> (~10%)</li>
                   <li><strong>Iris:</strong> (~5%) - best prognosis</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Patterns of Spread">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Breaks through Bruch's membrane (mushroom shape)</li>
                   <li>Scleral invasion via emissary channels</li>
                   <li>Optic nerve invasion (rare)</li>
@@ -109,12 +109,12 @@ export function Uvea() {
 
         <Section title="Metastatic Tumors to Uvea">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               The uvea, particularly the choroid, is the most common site of intraocular metastasis due to its rich blood supply.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Common Primary Sites">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Breast (most common in women)</li>
                   <li>Lung (most common in men)</li>
                   <li>Gastrointestinal tract</li>
@@ -124,7 +124,7 @@ export function Uvea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Features">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Often multifocal and bilateral</li>
                   <li>Flat or minimally elevated</li>
                   <li>Less pigmented than melanoma</li>
@@ -142,7 +142,7 @@ export function Uvea() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Iridocorneal Endothelial Syndrome">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Abnormal corneal endothelium</li>
                   <li>Peripheral anterior synechiae</li>
                   <li>Iris atrophy/holes</li>
@@ -150,14 +150,14 @@ export function Uvea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Iris Cysts">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Primary (iris pigment epithelium)</li>
                   <li>Secondary (implantation, parasitic)</li>
                   <li>Epithelial lining on histology</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Choroidal Hemangioma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Circumscribed or diffuse</li>
                   <li>Diffuse type: Sturge-Weber</li>
                   <li>Cavernous vascular spaces</li>

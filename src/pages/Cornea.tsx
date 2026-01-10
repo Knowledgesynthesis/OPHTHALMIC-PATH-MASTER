@@ -76,7 +76,7 @@ export function Cornea() {
             <PatternTable patterns={dystrophyPatterns} title="IC3D Classification Patterns" />
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Epithelial/Bowman Layer">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Map-Dot-Fingerprint (EBMD)</li>
                   <li>Meesmann dystrophy</li>
                   <li>Reis-Bücklers dystrophy</li>
@@ -84,7 +84,7 @@ export function Cornea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Stromal">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Granular (Type 1 & 2)</li>
                   <li>Lattice (Type 1 & variants)</li>
                   <li>Macular</li>
@@ -102,7 +102,7 @@ export function Cornea() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Band Keratopathy">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Calcium deposition in Bowman layer</li>
                   <li>Interpalpebral distribution</li>
                   <li>Associated with chronic inflammation</li>
@@ -110,7 +110,7 @@ export function Cornea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Pterygium">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>UV-related fibrovascular growth</li>
                   <li>Elastotic degeneration</li>
                   <li>Bowman destruction</li>
@@ -118,28 +118,28 @@ export function Cornea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Pinguecula">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Conjunctival elastic degeneration</li>
                   <li>Yellowish nodule</li>
                   <li>Does not invade cornea</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Terrien's Marginal">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Peripheral thinning</li>
                   <li>Lipid and vascularization</li>
                   <li>Intact epithelium</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Arcus Senilis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Lipid deposition</li>
                   <li>Clear zone at limbus</li>
                   <li>Age-related (or hyperlipidemia)</li>
                 </ul>
               </DiagramCard>
               <DiagramCard title="Salzmann's Nodular">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Subepithelial nodules</li>
                   <li>Hyaline material</li>
                   <li>Post-inflammatory</li>
@@ -151,11 +151,11 @@ export function Cornea() {
 
         <Section title="Keratoconus">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               Non-inflammatory ectasia with progressive corneal thinning and conical protrusion.
             </p>
             <DiagramCard title="Histopathological Features">
-              <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+              <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                 <li>Stromal thinning at apex</li>
                 <li>Breaks in Bowman layer</li>
                 <li>Iron deposits at base of cone (Fleischer ring)</li>
@@ -171,7 +171,7 @@ export function Cornea() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="LASIK/PRK">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Flap interface (LASIK)</li>
                   <li>Bowman layer absence (PRK)</li>
                   <li>Stromal thinning</li>
@@ -179,7 +179,7 @@ export function Cornea() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Corneal Transplant">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Graft-host junction</li>
                   <li>Rejection: lymphocytic infiltrate</li>
                   <li>Endothelial failure</li>

@@ -14,7 +14,7 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="True Rosettes (Flexner-Wintersteiner)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Central true lumen present</li>
                   <li>Cells arranged around empty center</li>
                   <li>Apical junctions visible</li>
@@ -22,7 +22,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Pseudorosettes (Homer Wright)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>No true lumen</li>
                   <li>Fibrillary neuropil center</li>
                   <li><strong>Non-specific:</strong> PNET, neuroblastoma, medulloepithelioma, retinoblastoma</li>
@@ -39,7 +39,7 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Melanocytoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Jet black, heavily pigmented</li>
                   <li>Large polyhedral cells</li>
                   <li>Abundant cytoplasmic melanin</li>
@@ -49,7 +49,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Melanoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Variable pigmentation</li>
                   <li>Spindle or epithelioid cells</li>
                   <li>Nuclear atypia, prominent nucleoli</li>
@@ -69,7 +69,7 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Reactive Lymphoid Hyperplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Polyclonal population</li>
                   <li>Mixed B and T cells</li>
                   <li>Germinal centers with tingible body macrophages</li>
@@ -78,7 +78,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="MALT Lymphoma">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Monoclonal B-cell population</li>
                   <li>Light chain restriction (kappa OR lambda)</li>
                   <li>Lymphoepithelial lesions</li>
@@ -95,12 +95,12 @@ export function Pitfalls() {
 
         <Section title="Inflammation vs Tumor Recurrence">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               In patients with prior malignancy, distinguishing treatment-related inflammation from tumor recurrence is critical.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Post-Treatment Inflammation">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Mixed inflammatory infiltrate</li>
                   <li>Fibrosis and scarring</li>
                   <li>No atypical cells</li>
@@ -108,7 +108,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Tumor Recurrence">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Atypical cells present</li>
                   <li>May be obscured by inflammation</li>
                   <li>Positive for original tumor markers</li>
@@ -123,17 +123,17 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Calcific Band Keratopathy">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   May mimic corneal infection with opacity. However, calcification in Bowman layer without inflammatory infiltrate distinguishes it from infectious keratitis.
                 </p>
               </DiagramCard>
               <DiagramCard title="Salzmann's Nodular Degeneration">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Subepithelial hyaline nodules may raise concern for neoplasia. Bland hyaline material without cellular atypia confirms degenerative nature.
                 </p>
               </DiagramCard>
               <DiagramCard title="Drusen vs Infiltrates">
-                <p className="text-sm text-[var(--color-muted-foreground)]">
+                <p className="text-sm text-muted-foreground">
                   Large confluent drusen may appear as "lesions" on fundoscopy. Location beneath RPE and characteristic appearance distinguish from inflammatory infiltrates.
                 </p>
               </DiagramCard>
@@ -145,7 +145,7 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Artifactual Retinal Detachment">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Very common processing artifact</li>
                   <li>Smooth separation of retina from RPE</li>
                   <li>No subretinal exudate or macrophages</li>
@@ -154,7 +154,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Surgical vs True Disease">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Crush artifact at specimen margins</li>
                   <li>Cautery artifact (thermal damage)</li>
                   <li>May obscure tumor margins</li>
@@ -170,12 +170,12 @@ export function Pitfalls() {
 
         <Section title="Retinoblastoma Mimics">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               Multiple conditions can present with leukocoria and mimic retinoblastoma clinically.
             </p>
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               <DiagramCard title="Persistent Fetal Vasculature">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Retrolental fibrovascular tissue</li>
                   <li>Microphthalmia</li>
                   <li>Elongated ciliary processes</li>
@@ -183,7 +183,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Coats Disease">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Telangiectatic vessels</li>
                   <li>Subretinal exudate (lipid-laden macrophages)</li>
                   <li>No calcification</li>
@@ -191,7 +191,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Toxocariasis">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Granulomatous inflammation</li>
                   <li>Eosinophils, Charcot-Leyden crystals</li>
                   <li>May see larva</li>
@@ -199,7 +199,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Retinal Dysplasia">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Disorganized retinal layers</li>
                   <li>Rosettes present</li>
                   <li>No mitoses or necrosis</li>
@@ -207,7 +207,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="ROP (Advanced)">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Premature infant</li>
                   <li>Fibrovascular tissue</li>
                   <li>Tractional detachment</li>
@@ -215,7 +215,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Norrie Disease">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>X-linked, bilateral</li>
                   <li>Retinal dysplasia</li>
                   <li>May have hearing loss</li>
@@ -230,7 +230,7 @@ export function Pitfalls() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Normal Epithelial Variations">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Acanthosis (reactive thickening)</li>
                   <li>Tangential sectioning artifact</li>
                   <li>Preserved polarity and maturation</li>
@@ -238,7 +238,7 @@ export function Pitfalls() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="CIN Features">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Nuclear hyperchromasia</li>
                   <li>Loss of polarity</li>
                   <li>Increased N:C ratio</li>

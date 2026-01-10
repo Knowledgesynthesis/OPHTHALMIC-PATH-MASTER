@@ -43,12 +43,12 @@ export function NormalAnatomy() {
 
         <Section title="Conjunctiva">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               The conjunctiva is a thin, transparent mucous membrane that covers the inner surface of the eyelids (palpebral) and the anterior surface of the sclera (bulbar).
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Structure">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Non-keratinized stratified columnar epithelium</li>
                   <li>Goblet cells for mucin production</li>
                   <li>Substantia propria (stroma)</li>
@@ -56,7 +56,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Regions">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Bulbar (covers sclera)</li>
                   <li>Palpebral (lines eyelids)</li>
                   <li>Fornix (reflection point)</li>
@@ -71,7 +71,7 @@ export function NormalAnatomy() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-3">
               <DiagramCard title="Iris">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Anterior border layer</li>
                   <li>Stroma with melanocytes</li>
                   <li>Dilator muscle</li>
@@ -80,7 +80,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Ciliary Body">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Pars plicata (ciliary processes)</li>
                   <li>Pars plana (flat portion)</li>
                   <li>Ciliary muscle (accommodation)</li>
@@ -89,7 +89,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Choroid">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Suprachoroidal space</li>
                   <li>Large vessel layer (Haller)</li>
                   <li>Medium vessel layer (Sattler)</li>
@@ -114,7 +114,7 @@ export function NormalAnatomy() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Structure">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Capsule (basement membrane)</li>
                   <li>Anterior epithelium (single layer)</li>
                   <li>Cortex (younger fibers)</li>
@@ -122,7 +122,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Key Features">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Avascular - nutrients from aqueous</li>
                   <li>Fibers lose nuclei and organelles</li>
                   <li>Crystallins maintain transparency</li>
@@ -135,12 +135,12 @@ export function NormalAnatomy() {
 
         <Section title="Optic Nerve">
           <div className="space-y-4">
-            <p className="text-[var(--color-muted-foreground)]">
+            <p className="text-muted-foreground">
               The optic nerve head (optic disc) is where ganglion cell axons exit the eye. It has no photoreceptors (physiological blind spot).
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Regions">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Surface nerve fiber layer</li>
                   <li>Prelaminar region</li>
                   <li>Lamina cribrosa</li>
@@ -148,7 +148,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Blood Supply">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Central retinal artery (surface)</li>
                   <li>Short posterior ciliary arteries (deep)</li>
                   <li>Circle of Zinn-Haller</li>
@@ -162,7 +162,7 @@ export function NormalAnatomy() {
           <div className="space-y-4">
             <div className="grid gap-4 md:grid-cols-2">
               <DiagramCard title="Contents">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>Globe</li>
                   <li>Extraocular muscles (6)</li>
                   <li>Optic nerve</li>
@@ -172,7 +172,7 @@ export function NormalAnatomy() {
                 </ul>
               </DiagramCard>
               <DiagramCard title="Extraocular Muscles">
-                <ul className="list-disc list-inside space-y-1 text-sm text-[var(--color-muted-foreground)]">
+                <ul className="list-disc list-inside space-y-1 text-sm text-muted-foreground">
                   <li>4 rectus muscles (SR, IR, MR, LR)</li>
                   <li>2 oblique muscles (SO, IO)</li>
                   <li>Levator palpebrae superioris</li>

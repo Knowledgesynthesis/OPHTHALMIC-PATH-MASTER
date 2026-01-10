@@ -21,7 +21,7 @@ export function ModulePage({ title, description, children }: ModulePageProps) {
         <div>
           <h1 className="text-2xl md:text-3xl font-bold">{title}</h1>
           {description && (
-            <p className="text-[var(--color-muted-foreground)] mt-1">{description}</p>
+            <p className="text-muted-foreground mt-1">{description}</p>
           )}
         </div>
       </div>

@@ -192,7 +192,7 @@ function CaseCard({ caseData }: { caseData: CaseData }) {
           <div>
             <CardTitle className="text-lg">{caseData.title}</CardTitle>
             <CardDescription className="mt-1">
-              <span className="inline-block px-2 py-0.5 rounded-full text-xs bg-[var(--color-primary)]/10 text-[var(--color-primary)]">
+              <span className="inline-block px-2 py-0.5 rounded-full text-xs bg-primary/10 text-primary">
                 {caseData.category}
               </span>
             </CardDescription>
@@ -209,12 +209,12 @@ function CaseCard({ caseData }: { caseData: CaseData }) {
       {isExpanded && (
         <CardContent className="space-y-4">
           <div>
-            <p className="text-sm font-medium text-[var(--color-muted-foreground)]">Clinical Presentation</p>
+            <p className="text-sm font-medium text-muted-foreground">Clinical Presentation</p>
             <p className="text-sm">{caseData.presentation}</p>
           </div>
 
           <div>
-            <p className="text-sm font-medium text-[var(--color-muted-foreground)]">Histopathological Findings</p>
+            <p className="text-sm font-medium text-muted-foreground">Histopathological Findings</p>
             <ul className="list-disc list-inside text-sm space-y-1 mt-1">
               {caseData.findings.map((finding, i) => (
                 <li key={i}>{finding}</li>
@@ -224,7 +224,7 @@ function CaseCard({ caseData }: { caseData: CaseData }) {
 
           {caseData.ihc && (
             <div>
-              <p className="text-sm font-medium text-[var(--color-muted-foreground)]">IHC/Special Stains</p>
+              <p className="text-sm font-medium text-muted-foreground">IHC/Special Stains</p>
               <ul className="list-disc list-inside text-sm space-y-1 mt-1">
                 {caseData.ihc.map((stain, i) => (
                   <li key={i}>{stain}</li>
@@ -234,7 +234,7 @@ function CaseCard({ caseData }: { caseData: CaseData }) {
           )}
 
           <div>
-            <p className="text-sm font-medium text-[var(--color-muted-foreground)]">Differential Diagnosis</p>
+            <p className="text-sm font-medium text-muted-foreground">Differential Diagnosis</p>
             <ul className="list-disc list-inside text-sm space-y-1 mt-1">
               {caseData.differential.map((dx, i) => (
                 <li key={i}>{dx}</li>
@@ -248,13 +248,13 @@ function CaseCard({ caseData }: { caseData: CaseData }) {
             </Button>
           ) : (
             <div className="space-y-4">
-              <div className="p-4 rounded-lg bg-[var(--color-primary)]/10 border border-[var(--color-primary)]/30">
-                <p className="text-sm font-medium text-[var(--color-primary)]">Diagnosis</p>
+              <div className="p-4 rounded-lg bg-primary/10 border border-primary/30">
+                <p className="text-sm font-medium text-primary">Diagnosis</p>
                 <p className="text-lg font-semibold mt-1">{caseData.diagnosis}</p>
               </div>
 
               <div>
-                <p className="text-sm font-medium text-[var(--color-muted-foreground)]">Key Teaching Points</p>
+                <p className="text-sm font-medium text-muted-foreground">Key Teaching Points</p>
                 <ul className="list-disc list-inside text-sm space-y-1 mt-1">
                   {caseData.keyPoints.map((point, i) => (
                     <li key={i}>{point}</li>
